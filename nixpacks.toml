@@ -1,0 +1,14 @@
+[phases.setup]
+cmds = ["pip install --upgrade pip"]
+
+[phases.install]
+cmds = ["pip install -r requirements.txt"]
+
+[phases.build]
+cmds = ["echo 'Building Stock Price Predictor...'"]
+
+[start]
+cmd = "python app.py"
+
+[providers]
+python = "3.9"
